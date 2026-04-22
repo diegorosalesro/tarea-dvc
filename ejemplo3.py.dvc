@@ -1,0 +1,5 @@
+outs:
+- md5: d3f6dfeae0099d616542f1025ee26691
+  size: 2626
+  hash: md5
+  path: ejemplo3.py
