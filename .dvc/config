@@ -1,0 +1,4 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = s3://bucket-diego-rosales-bussy-boss-2026/dvc-storage
